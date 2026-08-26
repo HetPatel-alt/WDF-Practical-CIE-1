@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHARUSAT | Help Desk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="navbar" class="navbar">
+        <ul type="none">
+            <li class="logo">CHARUSAT</li>
+            <li><a class="menuItem" href="#navbar">Home</a></li>
+            <li><a class="menuItem" href="#events">Events</a></li>
+            <li><a class="menuItem" href="#registration">Registration</a></li>
+            <li><a class="menuItem" href="#faq">FAQ</a></li>
+            <li><a class="menuItem" href="#contact">Contact</a></li>
+        </ul>
+    </div>
+    <div class="content" id="events">
+        <h1>Upcoming Events</h1><br>
+        <div class="cardsContainer">
+            <div class="cards"><h2>Technical Seminar</h2><br><h3>Date:- 30/8/26 <br>Venue:- RPCP CHARUSAT <br>Description:- </h3><h4>This is a description of Technical Seminar.</h4><button><a href="#registration">Register Now</a></button></div>
+            <div class="cards"><h2>Hackathon</h2><br><h3>Date:- 27/12/26 <br>Venue:- CSPIT, CHARUSAT <br>Description:- </h3><h4>This is a description of Hackathon.</h4><button><a href="#registration">Register Now</a></button></div>
+            <div class="cards"><h2>Web Development Workshop</h2><br><h3>Date:- 15/2/27 <br>Venue:- DEPSTAR, CHARUSAT <br>Description:- </h3><h4>This is a description of Web Development Workshop.</h4><button><a href="#registration">Register Now</a></button></div>
+            <div class="cards"><h2>Project Exhibition</h2><br><h3>Date:- 27/3/27 <br>Venue:- Center Square, CHARUSAT <br>Description:- </h3><h4>This is a description of Project Exhibition.</h4><button><a href="#registration">Register Now</a></button></div>
+        </div>
+    </div>
+    <div class="content" id="registration">
+        <h1>Event Registration Form</h1><br>
+        <form class="registrationForm">
+            <div class="formItem">
+                <label>Student Name</label><br><input type="text" required>
+            </div>
+            <div class="formItem">
+                <label>Student ID</label><br><input type="text" required>
+            </div>
+            <div class="formItem">
+                <label>Email</label><br><input type="email" required>
+            </div>
+            <div class="formItem">
+                <label>Mobile Number</label><br><input type="tel" required>
+            </div>
+            <div class="formItem">
+                <label>Select Event</label><br><select>
+                    <option>Technical Seminar</option>
+                    <option>Hackathon</option>
+                    <option>Web Development Workshop</option>
+                    <option>Project Exhibition</option>
+                </select>
+            </div>
+            <div class="formItem">
+                <label>Gender</label><br>
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female
+            </div>
+            <div class="formItem">
+                <button type="submit">Register</button>
+                <button type="reset">Reset</button>
+            </div>
+        </form>
+    </div>
+    <div class="content" id="faq">
+        <h1>FAQ</h1><br>
+
+        <div class="faqContainer">
+            <div class="faqItem">
+                <h3>How can I register for an event?</h3>
+                <p>You can register by filling the registration form.</p>
+            </div>
+            <div class="faqItem">
+                <h3>Is event registration free?</h3>
+                <p>Yes, registration for these college events is free.</p>
+            </div>
+            <div class="faqItem">
+                <h3>Where will the event be conducted?</h3>
+                <p>The event venue is mentioned in the event card.</p>
+            </div>
+            <div class="faqItem">
+                <h3>Can I participate in more than one event?</h3>
+                <p>Yes, you can participate in more than one event.</p>
+            </div>
+        </div>
+    </div>
+    <div class="content" id="contact">
+        <h1>Contact at</h1>
+        <h3>event_help_desk@charusat.edu.in</h3>
+        <h3>+91 5432167850</h3>
+    </div>
+    <footer>
+        <h3>CHARUSAT Event Management</h3>
+        <p>&copy; 2026 CHARUSAT</p>
+    </footer>
+</body>
+</html>
